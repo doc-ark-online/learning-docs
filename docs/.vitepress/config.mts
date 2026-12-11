@@ -579,30 +579,38 @@ export default defineConfigWithTheme<DefaultTheme.Config>({
         ]
       },
       {
-        text: '樱花校园 3D 角色制作指南',
+        text: '樱校3D制作指南',
         collapsible: true,
-        collapsed: true,
+        collapsed: false,
         items: [
           {
-            text: '环境准备',
-            link: '/ProductMaking-Guide/Sakura-Campus-3D-Character-1-Environment.md'
+            text: '服装与发型的制作',
+            link: '/ProductMaking-Guide/Sakura-Campus-3D-Creation-Guide.html#服装与发型的制作'
           },
           {
-            text: '模型制作',
-            link: '/ProductMaking-Guide/Sakura-Campus-3D-Character-2-Modeling.md'
+            text: '饰品的制作',
+            link: '/ProductMaking-Guide/Sakura-Campus-3D-Creation-Guide.html#饰品的制作'
           },
           {
-            text: '骨骼绑定',
-            link: '/ProductMaking-Guide/Sakura-Campus-3D-Character-3-Rigging.md'
+            text: '商品的上传',
+            link: '/ProductMaking-Guide/Sakura-Campus-3D-Creation-Guide.html#商品的上传'
           },
           {
-            text: '引擎配置',
-            link: '/ProductMaking-Guide/Sakura-Campus-3D-Character-4-Engine-Setup.md'
+            text: '审核与规范',
+            link: '/ProductMaking-Guide/Sakura-Campus-3D-Creation-Guide.html#审核与规范'
           },
           {
-            text: '商品上传',
-            link: '/ProductMaking-Guide/Sakura-Campus-3D-Character-5-Product-Upload.md'
-          }
+            text: '质检、投诉举报与处罚',
+            link: '/ProductMaking-Guide/Sakura-Campus-3D-Creation-Guide.html#质检、投诉举报与处罚'
+          },
+          {
+            text: '创作者示范教程',
+            link: '/ProductMaking-Guide/Sakura-Campus-3D-Creation-Guide.html#创作者示范教程'
+          },
+          {
+            text: '收益与结算',
+            link: '/ProductMaking-Guide/Sakura-Campus-3D-Creation-Guide.html#收益与结算'
+          },
         ]
       }
     ],
