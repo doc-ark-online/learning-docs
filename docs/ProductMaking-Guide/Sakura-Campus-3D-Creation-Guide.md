@@ -13,7 +13,7 @@
     <video controls preload="metadata" src="https://arkimg.ark.online/sakura-web-20261211-001.mp4"></video>
   - 下载并解压樱花校园项目工程文件，前期可用于观察美术效果，中后期进行服装绑定验证和输出prefab文件时需要
 
-  [下载 ssimulator-art-creator_v1.0.20_full.zip](https://arkimg.ark.online/ssimulator-art-creator_v1.0.20_full.zip)
+  [下载 ssimulator-art-creator_v1.0.20_full.zip](https://arkimg.ark.online/ssimulator-art-creatorv1.0.20.zip)
 
   - 如果在前期安装时没有安装Android Build Support 跟 iOS Build Support，可以在打开工程后，下载并安装Android Build Support 跟 iOS Build Support。如果在引擎安装阶段已经安装上述插件，则直接进入下一步。
 
