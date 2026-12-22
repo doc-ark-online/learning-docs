@@ -760,9 +760,9 @@ FBX Export面板默认即可，模型导出无需勾选Animation；
 
 ## 创作者示范教程
 
-- **樱校Maya服装教程已同步至B站：【【樱花校园模拟器Maya篇】全流程服装制作教程】** [观看视频](https://www.bilibili.com/video/BV1LD7567EM9/?share_source=copy_web)
-- **樱校Blender服装教程已同步至B站：【【樱花校园模拟器Blender篇】全流程服装制作教程】** [观看视频](https://www.bilibili.com/video/BV1xkgC6fEKa/?share_source=copy_web)
-- **樱校Blender发型教程已同步至B站：【【樱花校园模拟器Blender篇】全流程发型制作教程】** [观看视频](https://www.bilibili.com/video/BV169gC6HEby/?share_source=copy_web)
+- **樱校Maya服装教程：** [观看视频](https://www.bilibili.com/video/BV1LD7567EM9/?share_source=copy_web)
+- **樱校Blender服装教程：** [观看视频](https://www.bilibili.com/video/BV1xkgC6fEKa/?share_source=copy_web)
+- **樱校Blender发型教程：** [观看视频](https://www.bilibili.com/video/BV169gC6HEby/?share_source=copy_web)
 
 ## 收益与结算
 
